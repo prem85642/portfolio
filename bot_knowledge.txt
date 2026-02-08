@@ -1,0 +1,76 @@
+Prem Kumar Tiwari
+Data Scientist & ML Engineer
+Email: prem85642@gmail.com
+LinkedIn: [Prem Kumar Tiwari](https://www.linkedin.com/in/prem-kumar-tiwari-9603aa232/)
+GitHub: [Prem-AI-Engineer](https://github.com/prem85642)
+
+PROFESSIONAL SUMMARY:
+I am a Data Scientist and ML Engineer focused on building high-performance AI systems. I specialize in optimizing Large Language Models (LLMs), architecting cost-efficient RAG pipelines, and deploying production-ready AI agents on cloud platforms like AWS and Azure. A Computer Science graduate from SMVDU, I bridge the gap between research and production—building cost-efficient RAG pipelines and deploying real-world AI solutions.
+
+TECHNICAL SKILLS:
+- AI & Machine Learning: LLMs & RAG (TinyLlama, Phi-3, Mistral), Prompt Engineering, NLP, Generative AI, Agentic AI.
+- Frameworks & Libraries: PyTorch, TensorFlow, Hugging Face, LangChain, FastAPI, Scikit-learn, NumPy.
+- MLOps & Cloud: Docker, Git, MLflow, Prometheus, Grafana, AWS (SageMaker, Bedrock, Lambda), Azure AI, CI/CD.
+- Languages: Python, C++, SQL.
+
+EXPERIENCE:
+ML Research Intern | SMVDU (RP-126 Project Lab), Katra, India | Feb 2025 – April 2025
+• Developed "Optimized Lightweight LLMs for Medical QA" for low-resource devices (e.g., Raspberry Pi), enabling reliable offline question answering for clinicians.
+• Fine-tuned TinyLlama-1.1B and Phi-3 Mini on biomedical datasets using QLoRA (4-bit quantization), reducing model memory footprint to <2GB.
+• Architected a hybrid BioBERT + LSTM system to improve context retention, achieving 85-89% accuracy and minimizing hallucinations.
+• Implemented multimodal accessibility features (Text-to-Speech & Speech-to-Text), enhancing usability for medical professionals in high-pressure environments.
+
+PROJECTS:
+
+1. OptiRoute AI: Cost-Efficient LLM Routing
+   Goal: Optimize LLM inference costs by dynamically routing queries between local and commercial models.
+   Tech: Python, Hugging Face, Prometheus, Mistral-7B.
+   Result: Reduced operational costs by 40% while maintaining response quality.
+   Link: https://github.com/prem85642/-OptiRoute-AI
+
+2. AI-Powered Intelligent Intake Agent
+   Goal: Automate medical data entry from patient dialogues using NLP.
+   Tech: Mistral-7B, State Machines, FastAPI, HIPAA Compliance.
+   Result: Achieved 95% accuracy in entity extraction and reduced manual entry time by 60%.
+   Link: https://github.com/prem85642/Multilingual-Cognitive-Workflow-Assistant
+
+3. ML Algorithms From Scratch
+   Goal: Master the mathematical foundations of core Machine Learning algorithms.
+   Tech: Python, NumPy, Linear Algebra (No ML libraries).
+   Result: Implemented Gradient Descent, SVM, and K-Means from first principles.
+   Link: https://github.com/prem85642/ML-Algorithm-Without-Ml-Library
+
+4. Predicting Beats-per-Minute of Songs
+   Goal: Predict song BPM with high precision using ensemble regression models.
+   Tech: Python, XGBoost, Scikit-learn, Model Stacking.
+   Result: Secured competitive rank on Kaggle Leaderboard with automated pipelines.
+   Link: https://github.com/prem85642/Kaggle-Playground-Series
+
+5. LLM Cost Scaling
+   Goal: Manage token usage in multi-user LLM environments to prevent overspending.
+   Tech: Python, LLMs, Intelligent Caching & Routing.
+   Result: Achieved significant cost savings through optimized token allocation.
+   Link: https://github.com/prem85642/llm-cost-scaling
+
+6. Stock Price Prediction
+   Goal: Forecast stock market trends using deep learning techniques.
+   Tech: Python, LSTM (Long Short-Term Memory), Time-Series Analysis.
+   Result: Successfully captured long-term dependencies in historical market data.
+   Link: https://github.com/prem85642/Stock_Price_Prediction
+
+CERTIFICATIONS:
+- AWS Certified Solutions Architect – Associate (2028)
+- Databricks Certified Machine Learning Professional (2027)
+- AWS Certified Machine Learning Engineer – Associate (2028)
+- AWS Certified Cloud Practitioner (2028)
+- Microsoft Certified: Azure Data Scientist Associate (2027)
+
+EDUCATION:
+Bachelor of Technology in Computer Science and Engineering
+Shri Mata Vaishno Devi University (SMVDU), Katra, India
+June 2025
+
+EXTRAS & ACHIEVEMENTS:
+- Secured competitive rank on Kaggle Leaderboard for BPM prediction.
+- Actively contributing to open-source AI projects.
+- Open to full-time roles in Data Science & ML Engineering (Remote/Onsite).
